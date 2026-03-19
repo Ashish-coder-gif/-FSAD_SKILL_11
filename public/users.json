@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Alice Adams", "email": "alice.adams@example.com", "phone": "555-0101"},
+  {"id": 2, "name": "Brian Brooks", "email": "brian.brooks@example.com", "phone": "555-0202"},
+  {"id": 3, "name": "Chloe Chan", "email": "chloe.chan@example.com", "phone": "555-0303"},
+  {"id": 4, "name": "Daniel Diaz", "email": "daniel.diaz@example.com", "phone": "555-0404"},
+  {"id": 5, "name": "Emma Evans", "email": "emma.evans@example.com", "phone": "555-0505"}
+]
